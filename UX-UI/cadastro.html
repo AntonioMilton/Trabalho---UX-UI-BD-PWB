@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CityAlert - Criar Conta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="status-bar">
+      <span>9:41</span>
+      <div class="status-bar-icons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M1 7h2v3H1zM5 5h2v5H5zM9 3h2v7H9zM13 1h2v9h-2z"/></svg>
+        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5C2.5 3 4.5 2 7 2s4.5 1 6 3"/><path d="M3 7c1-1 2.5-1.5 4-1.5s3 0.5 4 1.5"/><circle cx="7" cy="9" r="1" fill="currentColor"/></svg>
+        <svg width="24" height="11" viewBox="0 0 24 11" fill="none" stroke="currentColor" stroke-width="1"><rect x="1" y="1" width="20" height="9" rx="2"/><rect x="3" y="3" width="16" height="5" rx="1" fill="currentColor"/><path d="M22 4v3" stroke-linecap="round"/></svg>
+      </div>
+    </div>
+
+    <div class="screen" style="padding-bottom: 24px;">
+      <div class="simple-header">
+        <a href="index.html" class="back-btn" aria-label="Voltar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </a>
+        <h2>Criar conta</h2>
+      </div>
+
+      <div class="content-padding">
+        <p style="color: var(--text-muted); margin-bottom: 20px;">Faça parte da comunidade e ajude a melhorar sua cidade.</p>
+
+        <form onsubmit="event.preventDefault(); window.location.href='home.html';">
+          <div class="form-group">
+            <label class="form-label" for="nome">Nome completo</label>
+            <input class="form-input" type="text" id="nome" placeholder="Ana Costa" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">E-mail</label>
+            <input class="form-input" type="email" id="email" placeholder="seu@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="senha">Senha</label>
+            <input class="form-input" type="password" id="senha" placeholder="Mínimo 6 caracteres" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="senha2">Confirmar senha</label>
+            <input class="form-input" type="password" id="senha2" placeholder="Repita a senha" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="bairro">Bairro</label>
+            <input class="form-input" type="text" id="bairro" placeholder="Ex.: Vila Madalena" />
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="margin-top: 8px;">Cadastrar</button>
+        </form>
+
+        <a href="index.html" class="form-link">Já tenho conta · Entrar</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

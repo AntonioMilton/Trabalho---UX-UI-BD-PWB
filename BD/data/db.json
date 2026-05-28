@@ -1,0 +1,144 @@
+{
+  "usuarios": [
+    {
+      "id": "u-001",
+      "nome": "Ana Costa",
+      "email": "ana@cityalert.com",
+      "senha": "senha123",
+      "bairro": "Bela Vista",
+      "pontos": 150,
+      "createdAt": "2025-11-12T14:23:00.000Z"
+    },
+    {
+      "id": "u-002",
+      "nome": "Marcos Ribeiro",
+      "email": "marcos@cityalert.com",
+      "senha": "senha123",
+      "bairro": "Pinheiros",
+      "pontos": 80,
+      "createdAt": "2025-12-03T09:10:00.000Z"
+    }
+  ],
+  "ocorrencias": [
+    {
+      "id": "oc-001",
+      "titulo": "Buraco enorme na Av. Paulista",
+      "descricao": "Buraco grande no asfalto próximo à estação Trianon-MASP, sentido Consolação. Já causou problemas em pelo menos 3 motos esta semana. Está se espalhando rapidamente após as últimas chuvas.",
+      "categoria": "via",
+      "status": "em_andamento",
+      "endereco": "Av. Paulista, 1578",
+      "bairro": "Bela Vista",
+      "lat": -23.5615,
+      "lng": -46.6565,
+      "foto": null,
+      "usuario_id": "u-001",
+      "votos": [
+        "u-002"
+      ],
+      "comentarios": [
+        {
+          "id": "c-101",
+          "usuario_id": "u-002",
+          "usuario_nome": "Marcos Ribeiro",
+          "texto": "Passei aí hoje cedo, realmente está muito perigoso. À noite mal dá pra enxergar.",
+          "createdAt": "2026-05-27T11:30:00.000Z"
+        }
+      ],
+      "createdAt": "2026-05-28T07:15:00.000Z"
+    },
+    {
+      "id": "oc-002",
+      "titulo": "Poste apagado há 3 dias",
+      "descricao": "O poste em frente ao número 250 está completamente apagado desde sábado. A rua fica muito escura à noite e tem muito movimento de pedestres.",
+      "categoria": "iluminacao",
+      "status": "em_analise",
+      "endereco": "Rua Harmonia, 250",
+      "bairro": "Vila Madalena",
+      "lat": -23.5443,
+      "lng": -46.6864,
+      "foto": null,
+      "usuario_id": "u-002",
+      "votos": [
+        "u-001"
+      ],
+      "comentarios": [],
+      "createdAt": "2026-05-28T04:00:00.000Z"
+    },
+    {
+      "id": "oc-003",
+      "titulo": "Bueiro entupido alagando a rua",
+      "descricao": "Sempre que chove a água sobe muito por causa do bueiro entupido na esquina. Hoje a água invadiu o estacionamento do mercado.",
+      "categoria": "alagamento",
+      "status": "reportado",
+      "endereco": "Rua dos Pinheiros, 821",
+      "bairro": "Pinheiros",
+      "lat": -23.5613,
+      "lng": -46.6925,
+      "foto": null,
+      "usuario_id": "u-001",
+      "votos": [],
+      "comentarios": [],
+      "createdAt": "2026-05-28T01:20:00.000Z"
+    },
+    {
+      "id": "oc-004",
+      "titulo": "Lixo acumulado há uma semana",
+      "descricao": "A caçamba não é recolhida há 7 dias. Já está atraindo ratos e o cheiro está insuportável na rua inteira.",
+      "categoria": "lixo",
+      "status": "resolvido",
+      "endereco": "Rua da Mooca, 1530",
+      "bairro": "Mooca",
+      "lat": -23.5494,
+      "lng": -46.6066,
+      "foto": null,
+      "usuario_id": "u-002",
+      "votos": [
+        "u-001"
+      ],
+      "comentarios": [
+        {
+          "id": "c-201",
+          "usuario_id": "u-001",
+          "usuario_nome": "Ana Costa",
+          "texto": "Recolheram hoje cedo, obrigada!",
+          "createdAt": "2026-05-27T13:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-05-21T10:00:00.000Z"
+    },
+    {
+      "id": "oc-005",
+      "titulo": "Árvore caída bloqueando calçada",
+      "descricao": "Com a chuva forte de ontem, uma árvore grande caiu sobre a calçada e está bloqueando a passagem. Pedestres estão tendo que descer para a rua.",
+      "categoria": "arvore",
+      "status": "em_andamento",
+      "endereco": "Rua Guaicurus, 1320",
+      "bairro": "Lapa",
+      "lat": -23.5279,
+      "lng": -46.7048,
+      "foto": null,
+      "usuario_id": "u-001",
+      "votos": [
+        "u-002"
+      ],
+      "comentarios": [],
+      "createdAt": "2026-05-27T08:00:00.000Z"
+    },
+    {
+      "id": "22e8b2b9-01ef-4053-b33c-acd84a4e62cc",
+      "titulo": "Buraco grande em frente a sinaleira",
+      "descricao": "",
+      "categoria": "via",
+      "status": "reportado",
+      "endereco": "",
+      "bairro": "",
+      "lat": -26.9529976343018,
+      "lng": -48.64030950418191,
+      "foto": null,
+      "usuario_id": "u-001",
+      "votos": [],
+      "comentarios": [],
+      "createdAt": "2026-05-28T16:00:26.101Z"
+    }
+  ]
+}

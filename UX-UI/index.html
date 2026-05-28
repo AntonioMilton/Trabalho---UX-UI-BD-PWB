@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CityAlert - Entrar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="phone-frame">
+    <!-- Status bar -->
+    <div class="status-bar">
+      <span>9:41</span>
+      <div class="status-bar-icons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M1 7h2v3H1zM5 5h2v5H5zM9 3h2v7H9zM13 1h2v9h-2z"/></svg>
+        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5C2.5 3 4.5 2 7 2s4.5 1 6 3"/><path d="M3 7c1-1 2.5-1.5 4-1.5s3 0.5 4 1.5"/><circle cx="7" cy="9" r="1" fill="currentColor"/></svg>
+        <svg width="24" height="11" viewBox="0 0 24 11" fill="none" stroke="currentColor" stroke-width="1"><rect x="1" y="1" width="20" height="9" rx="2"/><rect x="3" y="3" width="16" height="5" rx="1" fill="currentColor"/><path d="M22 4v3" stroke-linecap="round"/></svg>
+      </div>
+    </div>
+
+    <div class="splash">
+      <div class="splash-header">
+        <div class="splash-logo">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-7 8-12a8 8 0 1 0-16 0c0 5 8 12 8 12z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <h1 class="splash-title">CityAlert</h1>
+        <p class="splash-tagline">Reporte. Acompanhe. Transforme.</p>
+      </div>
+
+      <div class="splash-body">
+        <h2>Entrar</h2>
+
+        <form onsubmit="event.preventDefault(); window.location.href='home.html';">
+          <div class="form-group">
+            <label class="form-label" for="email">E-mail</label>
+            <input class="form-input" type="email" id="email" placeholder="seu@email.com" value="ana@cityalert.com" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="senha">Senha</label>
+            <input class="form-input" type="password" id="senha" placeholder="••••••••" value="senha123" />
+          </div>
+
+          <a href="#" class="helper-link">Esqueci a senha</a>
+
+          <button type="submit" class="btn btn-primary">Entrar</button>
+        </form>
+
+        <a href="home.html" class="btn btn-ghost" style="margin-top: 8px;">Entrar como demonstração</a>
+
+        <div class="divider" style="margin: 20px 0;"></div>
+
+        <a href="cadastro.html" class="form-link">Criar uma nova conta</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
